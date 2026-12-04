@@ -1,2 +1,2 @@
-alert("uh-oh!")
+console.log("here come trouble")
 
